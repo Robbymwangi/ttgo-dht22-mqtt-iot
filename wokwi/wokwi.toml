@@ -1,0 +1,6 @@
+# Optional: only needed if you use the Wokwi extension for VS Code.
+# For the wokwi.com website you can ignore this file.
+[wokwi]
+version = 1
+firmware = "main.py"
+elf = "main.py"

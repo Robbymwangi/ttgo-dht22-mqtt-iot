@@ -1,0 +1,7 @@
+# Python packages needed on the PC (the board side needs nothing from here).
+# Install with:  pip install -r requirements.txt
+# Pinned to 1.6.x: version 2.x changed the callback function signatures,
+# which would break the beginner-friendly on_connect/on_message in subscriber.py.
+paho-mqtt==1.6.1
+# Note: sqlite3, json, datetime are part of the Python standard library
+#       (no installation needed).
